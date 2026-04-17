@@ -101,7 +101,7 @@ go run ./cmd/server
 
 <img width="900" height="531" alt="image" src="https://github.com/user-attachments/assets/ed2e9a4e-14ba-4dbb-a382-1f14a21ee3f9" />
 
-Сессия завершилась и создалась новая. Проверим по cookie session_id.
+Сессия завершилась и создалась новая. Проверим по cookie session_id - значение изменилось.
 
 <img width="900" height="212" alt="image" src="https://github.com/user-attachments/assets/c440af63-7ede-4a90-99b3-371b920c71d4" />
 
